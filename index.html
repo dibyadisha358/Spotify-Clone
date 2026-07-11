@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auralis — Feel the Sound</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li class="brand"><img src="logo.png" alt="Auralis logo">Auralis</li>
+            <li class="nav-link active">Home</li>
+            <li class="nav-link">About</li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <div class="songlist">
+            <div class="songlist-header">
+                <span class="tagline">Playlist</span>
+                <h1>Best of NCS — No Copyright</h1>
+                <p class="subtitle">10 songs • Royalty-free electronic mix</p>
+            </div>
+            <!-- Song rows are rendered from data in script.js -->
+            <div id="songContainer" class="song-container"></div>
+        </div>
+        <div class="songbanner"></div>
+    </main>
+
+    <footer class="player">
+        <input type="range" id="myprogressbar" min="0" max="100" value="0" aria-label="Seek">
+        <div class="player-body">
+            <div class="songinfo">
+                <img src="playing.gif" width="40" alt="Now playing" id="gif">
+                <div class="songinfo-text">
+                    <span id="songInfoText">Select a song to play</span>
+                    <span id="songTime">0:00 / 0:00</span>
+                </div>
+            </div>
+
+            <div class="icon">
+                <i class="fa-solid fa-backward-step" id="backwardBtn" title="Previous" role="button" tabindex="0"></i>
+                <i class="fa-solid fa-circle-play" id="masterPlay" title="Play / Pause" role="button" tabindex="0"></i>
+                <i class="fa-solid fa-forward-step" id="forwardBtn" title="Next" role="button" tabindex="0"></i>
+            </div>
+
+            <div class="volume">
+                <i class="fa-solid fa-volume-high" id="volumeIcon" title="Mute" role="button" tabindex="0"></i>
+                <input type="range" id="volumeBar" min="0" max="100" value="100" aria-label="Volume">
+            </div>
+        </div>
+    </footer>
+
+    <audio id="audioPlayer" src="songs/1.mp3" preload="metadata"></audio>
+    <script src="https://kit.fontawesome.com/ede058baec.js" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>

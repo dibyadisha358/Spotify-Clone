@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Debug Player</title>
+</head>
+<body>
+  <button id="masterPlay">Play</button>
+  <audio id="audioPlayer" src="songs/1.mp3" preload="auto"></audio>
+  <script>
+    const audio = document.getElementById('audioPlayer');
+    const button = document.getElementById('masterPlay');
+    button.addEventListener('click', () => {
+      if (audio.paused) {
+        audio.play().then(() => button.textContent = 'Pause');
+      } else {
+        audio.pause();
+        button.textContent = 'Play';
+      }
+    });
+  </script>
+</body>
+</html>
